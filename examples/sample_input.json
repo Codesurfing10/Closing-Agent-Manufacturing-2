@@ -1,0 +1,41 @@
+{
+  "company": {
+    "name": "Acme Manufacturing Corp",
+    "industry": "Industrial Manufacturing",
+    "size": "1000-5000",
+    "website": "https://acmemfg.example.com",
+    "location": "Detroit, MI"
+  },
+  "contacts": [
+    {
+      "name": "Sarah Johnson",
+      "title": "Chief Procurement Officer",
+      "email": "sjohnson@acmemfg.example.com",
+      "phone": "313-555-0100",
+      "linkedin": "linkedin.com/in/sarahjohnson"
+    },
+    {
+      "name": "Michael Torres",
+      "title": "VP of Operations",
+      "email": "mtorres@acmemfg.example.com"
+    },
+    {
+      "name": "Linda Chen",
+      "title": "Plant Manager",
+      "phone": "313-555-0202"
+    },
+    {
+      "name": "James Park",
+      "title": "Supply Chain Director"
+    },
+    {
+      "name": "Amy Wilson",
+      "title": "Purchasing Manager",
+      "email": "awilson@acmemfg.example.com"
+    },
+    {
+      "name": "Robert Kim",
+      "title": "Senior Engineer"
+    }
+  ]
+}
